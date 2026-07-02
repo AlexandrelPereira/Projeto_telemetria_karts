@@ -1,0 +1,27 @@
+[
+    {
+        "caminho": "C:/Users/alexa/OneDrive/Ambiente de Trabalho/Dados_telemtria/test.xrk",
+        "piloto": "A.GIARDELLI",
+        "pista": "Adria Kart"
+    },
+    {
+        "caminho": "C:/Users/alexa/OneDrive/Ambiente de Trabalho/Dados_telemtria/20221009_145044_Diogo Caetano_217_Braga 4 sect_a_0280.xrk",
+        "piloto": "Diogo Caetano",
+        "pista": "Braga 4 sect"
+    },
+    {
+        "caminho": "C:/Universidade/wetransfer_poster-png_2026-02-27_1016/xrk-reader-jnr/samples/20221009_145044_Diogo Caetano_217_Braga 4 sect_a_0280.xrk",
+        "piloto": "Diogo Caetano",
+        "pista": "Braga 4 sect"
+    },
+    {
+        "caminho": "C:/Universidade/wetransfer_poster-png_2026-02-27_1016/xrk-reader-jnr/samples/test.xrk",
+        "piloto": "A.GIARDELLI",
+        "pista": "Adria Kart"
+    },
+    {
+        "caminho": "C:/Universidade/wetransfer_poster-png_2026-02-27_1016/xrk-reader-jnr/samples/20221009_091612_Diogo Caetano_217_Braga 4 sect_a_0276.xrk",
+        "piloto": "Diogo Caetano",
+        "pista": "Braga 4 sect"
+    }
+]
